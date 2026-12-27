@@ -1,25 +1,47 @@
-# Hi, I’m Yaiphaba
+# Khumbongmayum Yaiphaba Singh
 
-I’m an AI/ML engineer in Imphal, India. I build tools for understanding neural networks and applications that bring machine learning to problems in Manipur.
+**AI/ML engineer in Imphal, India.** I build tools that show what neural networks are doing, and apply machine learning to problems in Manipur.
 
-## [NeuroLens](https://github.com/Yaiphaba189/TrainLens) · See what happens during training
+[NeuroLens on PyPI](https://pypi.org/project/neurolens/) · [Projects](#projects) · [Open source](#open-source)
 
-I built NeuroLens to see which layers are still learning when the loss curve flattens. A Python client sends training data to a C++ and OpenGL viewer over TCP. The viewer shows gradient flow, parameter updates and signs of overfitting as a PyTorch model trains.
+## Featured: NeuroLens
 
-[![NeuroLens showing training and validation curves with an overfitting warning](https://raw.githubusercontent.com/Yaiphaba189/TrainLens/main/docs/monitor-overfitting.png)](https://github.com/Yaiphaba189/TrainLens#training-monitor)
+**[NeuroLens](https://github.com/Yaiphaba189/TrainLens)** is a live training monitor for PyTorch. It shows loss curves, gradient flow and parameter updates while a model trains, and warns about problems such as overfitting or a learning rate that is too high.
 
-[Install from PyPI](https://pypi.org/project/neurolens/) · [Run the PyTorch example](https://github.com/Yaiphaba189/TrainLens/blob/main/examples/torch_monitor_cnn.py) · [Read the monitor code](https://github.com/Yaiphaba189/TrainLens/blob/main/src/neurolens/monitor.py)
+A Python client streams data over TCP to a viewer written in C++ and OpenGL. If the viewer is closed or busy, data is dropped so that training is never blocked.
 
-## Applied ML projects
+```sh
+pip install neurolens
+```
 
-| Project | What to explore |
-| --- | --- |
-| [HarvestLink AI](https://github.com/Yaiphaba189/INNOTECH-FEST-2.0) | A team project for pineapple growers in Manipur. The [model notes](https://github.com/Yaiphaba189/INNOTECH-FEST-2.0/blob/main/Docs/DATA.md) explain what the leaf classifier can detect and where the system uses rules. |
-| [Citizen grievance routing](https://github.com/Yaiphaba189/Hackaton-AI-Driven-Solution-for-Citizen-Grivance-Intelligence-Platform) | A hackathon prototype for routing multilingual reports to public departments. See the [inference pipeline](https://github.com/Yaiphaba189/Hackaton-AI-Driven-Solution-for-Citizen-Grivance-Intelligence-Platform/blob/main/backend/pipelines/inference_pipeline.py). |
-| [Comic generator](https://github.com/Yaiphaba189/comic) | A Python project that turns stories into comic panels. Follow a scene from the [story parser](https://github.com/Yaiphaba189/comic/blob/main/backend/app/nlp/story_parser.py) to the [layout engine](https://github.com/Yaiphaba189/comic/blob/main/backend/app/vision/layout_engine.py). |
+[![NeuroLens showing training and validation curves with an overfitting warning](https://raw.githubusercontent.com/Yaiphaba189/TrainLens/main/docs/monitor-overfitting.png)](https://github.com/Yaiphaba189/TrainLens)
+
+[Documentation](https://github.com/Yaiphaba189/TrainLens#readme) · [PyTorch example](https://github.com/Yaiphaba189/TrainLens/blob/main/examples/torch_monitor_cnn.py) · [Open issues](https://github.com/Yaiphaba189/TrainLens/issues)
+
+## Projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[HarvestLink AI](https://github.com/Yaiphaba189/INNOTECH-FEST-2.0)** | Helps pineapple growers in Manipur screen leaf photos, time their harvest and share transport. The leaf model scores 97.0% on 332 held-out public images. Team project. | PyTorch, FastAPI, PostGIS, Next.js |
+| **[Citizen grievance platform](https://github.com/Yaiphaba189/Hackaton-AI-Driven-Solution-for-Citizen-Grivance-Intelligence-Platform)** | Transcribes and translates citizen reports, then suggests a priority and department. Hackathon prototype. | Transformers, FastAPI, Next.js |
+| **[Hybrid intrusion detection](https://github.com/Yaiphaba189/IDS-RM-DL)** | Compares Random Forest and BiLSTM models at catching rare network attacks. | PyTorch, scikit-learn, Scapy |
+| **[LLM fine-tuning](https://github.com/Yaiphaba189/LLM-FT)** | Adapts TinyLlama 1.1B into a small coding assistant with LoRA. | PEFT, TRL, Streamlit |
+| **[AI comic generator](https://github.com/Yaiphaba189/comic)** | Turns a short story into an illustrated comic page. | Stable Diffusion, scikit-learn, OpenCV |
+| **[Encrypted chat](https://github.com/Yaiphaba189/chat-app)** | Real-time chat that encrypts messages in the browser. | TypeScript, Socket.IO, Web Crypto |
+
+## Skills
+
+- **Machine learning:** PyTorch, Transformers, PEFT, scikit-learn, computer vision, NLP
+- **Languages:** Python, C++, TypeScript, SQL
+- **Applications:** FastAPI, Next.js, PostgreSQL, Docker
+- **Tooling:** CMake, OpenGL, GitHub Actions, PyPI packaging
 
 ## Open source
 
-I’m looking for collaborators on **Windows support** and **JAX or TensorFlow integrations** for NeuroLens. [See where you can help](https://github.com/Yaiphaba189/TrainLens/blob/main/CONTRIBUTING.md#help-wanted).
+NeuroLens welcomes contributors. Good places to start:
 
-I also [proposed a clarification to pdfplumber’s table documentation](https://github.com/jsvine/pdfplumber/pull/1496) about when an empty result is `None` or `[]`.
+- [Windows support for the viewer](https://github.com/Yaiphaba189/TrainLens/issues/1)
+- [A helper for JAX or TensorFlow](https://github.com/Yaiphaba189/TrainLens/issues/2)
+- [More layer types in the network view](https://github.com/Yaiphaba189/TrainLens/issues/3)
+
+I have also [proposed a documentation fix to pdfplumber](https://github.com/jsvine/pdfplumber/pull/1496) that explains when table extraction returns `None` or `[]`.
