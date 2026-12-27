@@ -1,47 +1,60 @@
-# Khumbongmayum Yaiphaba Singh
+<div align="center">
 
-**AI/ML engineer in Imphal, India.** I build tools that show what neural networks are doing, and apply machine learning to problems in Manipur.
+<img src="./assets/banner.png" width="100%" alt="Welcome to Yaiphaba's GitHub" />
 
-[NeuroLens on PyPI](https://pypi.org/project/neurolens/) · [Projects](#projects) · [Open source](#open-source)
+<a href="https://github.com/Yaiphaba189"><img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-## Featured: NeuroLens
+</div>
 
-**[NeuroLens](https://github.com/Yaiphaba189/TrainLens)** is a live training monitor for PyTorch. It shows loss curves, gradient flow and parameter updates while a model trains, and warns about problems such as overfitting or a learning rate that is too high.
+<br/>
 
-A Python client streams data over TCP to a viewer written in C++ and OpenGL. If the viewer is closed or busy, data is dropped so that training is never blocked.
+<h2 align="center">About me</h2>
 
-```sh
-pip install neurolens
-```
+<p align="center">
+Hello there! I'm <b>Khumbongmayum Yaiphaba Singh</b>, an AI/ML engineer.<br/>
+I engineer intelligent software systems, combining applied machine learning, large language models and scalable backend architecture to solve real-world problems.
+</p>
 
-[![NeuroLens showing training and validation curves with an overfitting warning](https://raw.githubusercontent.com/Yaiphaba189/TrainLens/main/docs/monitor-overfitting.png)](https://github.com/Yaiphaba189/TrainLens)
+<br/>
 
-[Documentation](https://github.com/Yaiphaba189/TrainLens#readme) · [PyTorch example](https://github.com/Yaiphaba189/TrainLens/blob/main/examples/torch_monitor_cnn.py) · [Open issues](https://github.com/Yaiphaba189/TrainLens/issues)
+<h2 align="center">Technologies</h2>
 
-## Projects
+<p align="center">
+<img src="https://img.shields.io/badge/PYTHON-000000?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+<img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+<br/>
+<img src="https://img.shields.io/badge/PYTORCH-000000?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+<img src="https://img.shields.io/badge/TENSORFLOW-000000?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/TRANSFORMERS-000000?style=for-the-badge&logo=huggingface&logoColor=white" alt="Transformers" />
+<br/>
+<img src="https://img.shields.io/badge/FASTAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/NODE.JS-000000?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/DJANGO-000000?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+<img src="https://img.shields.io/badge/REACT-000000?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/TAILWIND-000000?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<br/>
+<img src="https://img.shields.io/badge/POSTGRESQL-000000?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MYSQL-000000?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/PGVECTOR-000000?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector" />
+<img src="https://img.shields.io/badge/DOCKER-000000?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+<img src="https://img.shields.io/badge/GIT-000000?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **[HarvestLink AI](https://github.com/Yaiphaba189/INNOTECH-FEST-2.0)** | Helps pineapple growers in Manipur screen leaf photos, time their harvest and share transport. The leaf model scores 97.0% on 332 held-out public images. Team project. | PyTorch, FastAPI, PostGIS, Next.js |
-| **[Citizen grievance platform](https://github.com/Yaiphaba189/Hackaton-AI-Driven-Solution-for-Citizen-Grivance-Intelligence-Platform)** | Transcribes and translates citizen reports, then suggests a priority and department. Hackathon prototype. | Transformers, FastAPI, Next.js |
-| **[Hybrid intrusion detection](https://github.com/Yaiphaba189/IDS-RM-DL)** | Compares Random Forest and BiLSTM models at catching rare network attacks. | PyTorch, scikit-learn, Scapy |
-| **[LLM fine-tuning](https://github.com/Yaiphaba189/LLM-FT)** | Adapts TinyLlama 1.1B into a small coding assistant with LoRA. | PEFT, TRL, Streamlit |
-| **[AI comic generator](https://github.com/Yaiphaba189/comic)** | Turns a short story into an illustrated comic page. | Stable Diffusion, scikit-learn, OpenCV |
-| **[Encrypted chat](https://github.com/Yaiphaba189/chat-app)** | Real-time chat that encrypts messages in the browser. | TypeScript, Socket.IO, Web Crypto |
+<br/>
 
-## Skills
+<h2 align="center">Statistics</h2>
 
-- **Machine learning:** PyTorch, Transformers, PEFT, scikit-learn, computer vision, NLP
-- **Languages:** Python, C++, TypeScript, SQL
-- **Applications:** FastAPI, Next.js, PostgreSQL, Docker
-- **Tooling:** CMake, OpenGL, GitHub Actions, PyPI packaging
+<p align="center">
+<img src="./assets/stats.svg" width="49%" alt="GitHub stats" />
+<img src="./assets/streak.svg" width="49%" alt="Contribution streak" />
+</p>
 
-## Open source
+<p align="center">
+<img src="./assets/graph.svg" width="98%" alt="Contribution graph" />
+</p>
 
-NeuroLens welcomes contributors. Good places to start:
-
-- [Windows support for the viewer](https://github.com/Yaiphaba189/TrainLens/issues/1)
-- [A helper for JAX or TensorFlow](https://github.com/Yaiphaba189/TrainLens/issues/2)
-- [More layer types in the network view](https://github.com/Yaiphaba189/TrainLens/issues/3)
-
-I have also [proposed a documentation fix to pdfplumber](https://github.com/jsvine/pdfplumber/pull/1496) that explains when table extraction returns `None` or `[]`.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3f3f46,50:18181b,100:000000&height=90&section=footer" width="100%" alt="" />
