@@ -17,6 +17,24 @@ I engineer intelligent software systems, combining applied machine learning, lar
 
 <br/>
 
+<h2 align="center">Featured project</h2>
+
+<p align="center">
+<b>NeuroLens</b> is a live training monitor for PyTorch, with a viewer written in C++ and OpenGL.<br/>
+It shows loss curves, gradient flow and parameter updates while a model trains, and warns you when something goes wrong.
+</p>
+
+<p align="center">
+<a href="https://github.com/Yaiphaba189/TrainLens"><img src="https://raw.githubusercontent.com/Yaiphaba189/TrainLens/main/docs/monitor-overfitting.png" width="85%" alt="NeuroLens showing training curves with an overfitting warning" /></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Yaiphaba189/TrainLens"><img src="https://img.shields.io/badge/VIEW_PROJECT-000000?style=for-the-badge&logo=github&logoColor=white" alt="View project on GitHub" /></a>
+<a href="https://pypi.org/project/neurolens/"><img src="https://img.shields.io/badge/INSTALL_FROM_PYPI-000000?style=for-the-badge&logo=pypi&logoColor=white" alt="Install from PyPI" /></a>
+</p>
+
+<br/>
+
 <h2 align="center">Technologies</h2>
 
 <p align="center">
